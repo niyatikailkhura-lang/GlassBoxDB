@@ -35,6 +35,7 @@
 
 ## Project Structure
 
+```text
 glassboxdb-c-react-demo/
 ├── engine/
 │   └── main.cpp                    # Unified C++20 storage engine + Winsock2 HTTP server
@@ -45,6 +46,8 @@ glassboxdb-c-react-demo/
 │   └── package.json
 ├── start.bat                       # One-click Windows build & launch script
 ├── .gitignore
+└── README.md
+```
 └── README.md
 
 ---

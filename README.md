@@ -6,6 +6,7 @@
 
 ## Architecture
 
+```text
 +-----------------------------------------------------------------------+
 |                     React + Vite Dashboard (:5173)                    |
 |  Command Console · LRU Buffer Pool · Causal Trace · SVG B+ Tree       |
@@ -19,6 +20,7 @@
 |  3. 4-Frame RAM Buffer Pool         --> Pinning, Dirty, LRU Clock     |
 |  4. 4,096-Byte Disk Manager         --> Binary offset page I/O        |
 +-----------------------------------------------------------------------+
+```
 
 ### Core Storage Engine Layers (`engine/main.cpp`)
 * **Disk Manager (`4,096-Byte Binary Pages`):** Manages fixed-size `4 KB` disk blocks in `glassbox.db` using direct byte-offset reads and writes (`std::fstream`).

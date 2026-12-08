@@ -1,0 +1,14 @@
+# Compiled binaries
+*.exe
+*.obj
+*.o
+
+# Runtime database & WAL files
+*.db
+*.wal
+*.log
+
+# React / Node dependencies & build output
+ui/node_modules/
+ui/dist/
+.vite/
